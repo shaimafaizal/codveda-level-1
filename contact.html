@@ -1,0 +1,181 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | MITTI & MASALA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">MITTI <span>&</span> MASALA</a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">Our Story</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Contact Banner -->
+    <section class="contact-hero">
+        <div>
+            <p class="section-label">WE WOULD LOVE TO HEAR FROM YOU</p>
+            <h1>Contact Us</h1>
+            <p>Good food brings people together. Let's connect!</p>
+        </div>
+    </section>
+
+    <!-- Contact Introduction -->
+    <section class="contact-intro">
+        <p class="section-label">GET IN TOUCH</p>
+        <h2>We Welcome You to Our Table</h2>
+        <p>
+            Whether you have a question, want to share feedback
+            or simply wish to say hello, we would be delighted
+            to hear from you.
+        </p>
+    </section>
+
+    <!-- Contact Information and Form -->
+    <section class="contact-section">
+
+        <div class="contact-details">
+            <h2>Visit Our Restaurant</h2>
+
+            <img
+                src="images/restaurant-food.jpg"
+                alt="MITTI & MASALA restaurant dining"
+            >
+
+            <div class="detail-item">
+                <h3>Our Address</h3>
+                <p>123 Heritage Road, Colombo, Sri Lanka</p>
+            </div>
+
+            <div class="detail-item">
+                <h3>Call Us</h3>
+                <p>+94 11 234 5678</p>
+            </div>
+
+            <div class="detail-item">
+                <h3>Email Us</h3>
+                <p>hello@mittiandmasala.example</p>
+            </div>
+
+            <div class="detail-item">
+                <h3>Opening Hours</h3>
+                <p>Monday – Sunday</p>
+                <p>11:00 AM – 10:00 PM</p>
+            </div>
+        </div>
+
+
+<!-- Contact Form -->
+<div class="contact-form-container">
+    <p class="section-label">SEND US A MESSAGE</p>
+    <h2>We'd Love to Hear From You</h2>
+
+    <form class="contact-form"
+          onsubmit="event.preventDefault(); alert('Thank you for contacting MITTI & MASALA! Your message has been received.'); this.reset(); return false;">
+
+        <div class="form-group">
+            <label for="name">Your Name</label>
+            <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Enter your name"
+                required
+            >
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email Address</label>
+            <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Enter your email"
+                required
+            >
+        </div>
+
+        <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input
+                type="tel"
+                id="phone"
+                name="phone"
+                placeholder="Enter your phone number"
+            >
+        </div>
+
+        <div class="form-group">
+            <label for="subject">Subject</label>
+            <input
+                type="text"
+                id="subject"
+                name="subject"
+                placeholder="Enter message subject"
+                required
+            >
+        </div>
+
+        <div class="form-group">
+            <label for="message">Your Message</label>
+            <textarea
+                id="message"
+                name="message"
+                rows="5"
+                placeholder="Write your message here..."
+                required
+            ></textarea>
+        </div>
+
+        <button type="submit" class="btn">
+            SEND MESSAGE
+        </button>
+
+    </form>
+
+    <p class="form-note">
+        This is a demonstration form. Messages are not
+        submitted or stored.
+    </p>
+</div>
+
+    </section>
+
+    <!-- Closing Message -->
+    <section class="contact-closing">
+        <h2>Come Hungry. Leave Happy.</h2>
+        <p>Experience the warmth, flavours and traditions of MITTI & MASALA.</p>
+        <a href="menu.html" class="btn">EXPLORE OUR MENU</a>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h2>MITTI <span>&</span> MASALA</h2>
+        <p>Rooted in Tradition. Made with Love.</p>
+
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">Our Story</a>
+            <a href="menu.html">Menu</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <p class="copyright">
+            &copy; 2026 MITTI & MASALA. All rights reserved.
+        </p>
+    </footer>
+
+</body>
+</html>
