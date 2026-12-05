@@ -1,9 +1,633 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My Portfolio</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Shaima Faizal's personal portfolio. AI undergraduate exploring programming, web development and technology.">
+
+    <title>Shaima Faizal | Personal Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    <h1>My Portfolio</h1>
+
+    <!-- NAVIGATION -->
+    <header class="navbar">
+        <a href="#home" class="logo">SF<span>.</span></a>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#projects">My Work</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact" class="nav-contact">Let's Talk ↗</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero" id="home">
+
+            <div class="hero-left">
+                <p class="eyebrow">
+                    <span class="status-dot"></span>
+                    HELLO, WELCOME TO MY SPACE
+                </p>
+
+                <h1>
+                    I'm Shaima<br>
+                    <span>Faizal.</span>
+                </h1>
+
+                <p class="hero-description">
+                    An AI undergraduate with a curiosity for technology,
+                    creativity and building things that make a difference.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="primary-button">
+                        Explore my work ↗
+                    </a>
+
+                    <a href="#about" class="text-button">
+                        A little about me
+                    </a>
+                </div>
+
+                <div class="hero-note">
+                    <span>01 / 05</span>
+                    <span>CURIOUS MIND. CREATIVE SPIRIT.</span>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+
+                <div class="photo-card photo-card-one">
+                    <img
+                        src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=700"
+                        alt="Creative workspace with a laptop"
+                    >
+                    <span>always learning</span>
+                </div>
+
+                <div class="photo-card photo-card-two">
+                    <img
+                        src="https://images.unsplash.com/photo-1455390582262-044cdead277a?w=500"
+                        alt="Notebook and creative planning"
+                    >
+                </div>
+
+                <div class="floating-note">
+                    <span>✳</span>
+                    learning something new,
+                    one day at a time.
+                </div>
+
+                <div class="hero-sticker">
+                    CREATIVE<br>THINKER
+                </div>
+
+            </div>
+        </section>
+
+        <!-- INTRODUCTION STRIP -->
+        <section class="intro-strip">
+            <p>
+                TECHNOLOGY <span>✳</span>
+                CREATIVITY <span>✳</span>
+                CONTINUOUS LEARNING <span>✳</span>
+                NEW IDEAS <span>✳</span>
+            </p>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="about-section section-padding" id="about">
+
+            <div class="section-label">
+                <span>01</span>
+                <p>A LITTLE ABOUT ME</p>
+            </div>
+
+            <div class="about-content">
+
+                <h2>
+                    Learning, exploring
+                    and finding my place
+                    in the world of
+                    <em>technology.</em>
+                </h2>
+
+                <div class="about-text">
+                    <p>
+                        I'm Shaima, a first-year undergraduate studying
+                        Artificial Intelligence at APIIT. I'm interested
+                        in understanding how technology works and how
+                        creative ideas can become practical solutions.
+                    </p>
+
+                    <p>
+                        I'm currently developing my skills in programming,
+                        web development and AI. I enjoy learning through
+                        hands-on projects and challenging myself to try
+                        something new.
+                    </p>
+
+                    <a href="#contact" class="underlined-link">
+                        Get to know me ↗
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="about-details">
+                <div>
+                    <span>01</span>
+                    <p>AI Undergraduate</p>
+                </div>
+
+                <div>
+                    <span>02</span>
+                    <p>Always Learning</p>
+                </div>
+
+                <div>
+                    <span>03</span>
+                    <p>Creative Problem Solver</p>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- PROJECTS -->
+        <section class="projects-section section-padding" id="projects">
+
+            <div class="projects-heading">
+
+                <div>
+                    <div class="section-label">
+                        <span>02</span>
+                        <p>THINGS I'VE WORKED ON</p>
+                    </div>
+
+                    <h2>
+                        A collection of<br>
+                        <em>my work.</em>
+                    </h2>
+                </div>
+
+                <p class="projects-intro">
+                    A collection of academic assignments and hands-on
+                    projects from my learning journey. Each project
+                    has helped me develop new skills and explore
+                    different areas of technology.
+                </p>
+
+            </div>
+
+            <div class="project-gallery">
+
+                <!-- PROJECT 1: MITTI & MASALA -->
+                <article class="project project-large">
+
+                    <a
+                        href="https://shaimafaizal.github.io/codveda-level-1/Task-1-Mitti-and-Masala/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="project-image restaurant-image"
+                    >
+                        <img
+                            src="images/mitti-masala.png"
+                            alt="MITTI & MASALA restaurant website homepage"
+                        >
+
+                        <span class="image-link">VIEW PROJECT ↗</span>
+                    </a>
+
+                    <div class="project-info">
+                        <div>
+                            <span class="project-type">CODVEDA INTERNSHIP · TASK 01</span>
+                            <h3>MITTI & MASALA</h3>
+                            <p>
+                                A multi-page website concept for an Indian
+                                restaurant, designed with a warm and
+                                traditional visual identity.
+                            </p>
+                        </div>
+
+                        <span class="project-number">01</span>
+                    </div>
+
+                    <div class="project-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>Responsive Design</span>
+                    </div>
+
+                </article>
+
+                <!-- PROJECT 2: LIBRARY ASSISTANT CHATBOT -->
+                <article class="project project-offset">
+
+                    <div class="project-image chatbot-image">
+
+                        <div class="chatbot-window">
+
+                            <div class="chatbot-header">
+                                <div class="chatbot-avatar">AI</div>
+
+                                <div class="chatbot-heading">
+                                    <strong>Library Assistant</strong>
+                                    <small>Online · Ready to help</small>
+                                </div>
+
+                                <span class="chatbot-online"></span>
+                            </div>
+
+                            <div class="chatbot-messages">
+
+                                <div class="chatbot-message">
+                                    Hello! Welcome to the library. How can I help you today?
+                                </div>
+
+                                <div class="chatbot-message user">
+                                    How can I find a book?
+                                </div>
+
+                                <div class="chatbot-message">
+                                    You can search by book title, author or category.
+                                </div>
+
+                                <div class="chatbot-typing">
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                </div>
+
+                            </div>
+
+                            <div class="chatbot-input-area">
+                                <div class="chatbot-input">
+                                    <span>Type your message...</span>
+                                    <span class="chatbot-send">➤</span>
+                                </div>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="project-info">
+                        <div>
+                            <span class="project-type">ACADEMIC ASSIGNMENT</span>
+                            <h3>Library Assistant Chatbot</h3>
+                            <p>
+                                A Python-based chatbot exploring basic
+                                natural language processing, text
+                                preprocessing and intent matching.
+                            </p>
+                        </div>
+
+                        <span class="project-number">02</span>
+                    </div>
+
+                    <div class="project-tags">
+                        <span>Python</span>
+                        <span>Basic NLP</span>
+                        <span>Intent Matching</span>
+                    </div>
+
+                </article>
+
+                <!-- PROJECT 3: HOSPITAL MANAGEMENT SYSTEM -->
+                <article class="project">
+
+                    <div class="project-image hospital-image">
+                        <img
+                            src="images/hospital-management.png"
+                            alt="Hospital Management System C++ project screenshot"
+                        >
+                    </div>
+
+                    <div class="project-info">
+                        <div>
+                            <span class="project-type">ACADEMIC ASSIGNMENT</span>
+                            <h3>Hospital Management System</h3>
+                            <p>
+                                A C++ project using object-oriented
+                                programming concepts to work with
+                                patient records and basic system functions.
+                            </p>
+                        </div>
+
+                        <span class="project-number">03</span>
+                    </div>
+
+                    <div class="project-tags">
+                        <span>C++</span>
+                        <span>OOP</span>
+                    </div>
+
+                </article>
+
+                <!-- PROJECT 4: WEBSITE DESIGN & DEVELOPMENT -->
+                <article class="project project-offset-small">
+
+                    <a
+                        href="https://shaimafaizal26.wixsite.com/my-site-2"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="project-image website-image"
+                    >
+                        <img
+                            src="images/website-design.png"
+                            alt="Website Design and Development project homepage"
+                        >
+
+                        <span class="image-link">VIEW WEBSITE ↗</span>
+                    </a>
+
+                    <div class="project-info">
+                        <div>
+                            <span class="project-type">ACADEMIC ASSIGNMENT</span>
+                            <h3>Website Design & Development</h3>
+                            <p>
+                                A website design project involving
+                                Figma wireframes and website creation
+                                using Wix.
+                            </p>
+                        </div>
+
+                        <span class="project-number">04</span>
+                    </div>
+
+                    <div class="project-tags">
+                        <span>Figma</span>
+                        <span>Wix</span>
+                        <span>Web Design</span>
+                    </div>
+
+                </article>
+
+                <!-- PROJECT 5: SMARTMOBILE DATABASE -->
+                <article class="project project-large">
+
+                    <div class="project-image smartmobile-image">
+
+                        <div class="database-preview">
+
+                            <div class="database-top">
+                                <span>SMARTMOBILE DATABASE</span>
+                                <span>MySQL WORKSPACE</span>
+                            </div>
+
+                            <div class="database-content">
+
+                                <aside class="database-sidebar">
+                                    <span>TABLES</span>
+                                    <p class="active">▦ Customer</p>
+                                    <p>▦ Employee</p>
+                                    <p>▦ Supplier</p>
+                                    <p>▦ Product</p>
+                                    <p>▦ Invoice</p>
+                                    <p>▦ RepairService</p>
+                                </aside>
+
+                                <div class="database-main">
+
+                                    <small>QUERY EDITOR</small>
+                                    <h4>SQL Query</h4>
+
+                                    <div class="sql-editor">
+                                        <div><span class="sql-comment">-- Customer records</span></div>
+                                        <div><span class="sql-keyword">SELECT</span> CustomerID,</div>
+                                        <div> CustomerName, Contact</div>
+                                        <div><span class="sql-keyword">FROM</span> <span class="sql-table">Customer</span>;</div>
+                                    </div>
+
+                                    <div class="database-table-title">
+                                        <span>QUERY RESULTS</span>
+                                        <span>3 records</span>
+                                    </div>
+
+                                    <table class="database-grid">
+                                        <thead>
+                                            <tr>
+                                                <th>Customer ID</th>
+                                                <th>Customer Name</th>
+                                                <th>Contact</th>
+                                            </tr>
+                                        </thead>
+
+                                        <tbody>
+                                            <tr>
+                                                <td>C001</td>
+                                                <td>Sample Customer</td>
+                                                <td>0771234567</td>
+                                            </tr>
+                                            <tr>
+                                                <td>C002</td>
+                                                <td>Sample Customer</td>
+                                                <td>0712345678</td>
+                                            </tr>
+                                            <tr>
+                                                <td>C003</td>
+                                                <td>Sample Customer</td>
+                                                <td>0761234567</td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+
+                                </div>
+                            </div>
+
+                            <div class="database-footer">
+                                DATABASE DESIGN · SQL · QUERY RESULTS
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="project-info">
+                        <div>
+                            <span class="project-type">ACADEMIC DATABASE ASSIGNMENT</span>
+                            <h3>SmartMobile Database</h3>
+                            <p>
+                                A relational database designed for a
+                                mobile phone shop to manage customers,
+                                employees, suppliers, products, invoices
+                                and repair services. Includes SQL queries,
+                                joins, grouping and a reporting view.
+                            </p>
+                        </div>
+
+                        <span class="project-number">05</span>
+                    </div>
+
+                    <div class="project-tags">
+                        <span>MySQL</span>
+                        <span>SQL</span>
+                        <span>Database Design</span>
+                        <span>Joins & Views</span>
+                    </div>
+
+                </article>
+
+            </div>
+        </section>
+
+        <!-- SKILLS -->
+        <section class="skills-section section-padding" id="skills">
+
+            <div class="section-label">
+                <span>03</span>
+                <p>WHAT I'M LEARNING</p>
+            </div>
+
+            <div class="skills-layout">
+
+                <h2>
+                    Skills in<br>
+                    <em>progress.</em>
+                </h2>
+
+                <div class="skills-list">
+
+                    <div class="skill-row">
+                        <span>01</span>
+                        <p>Programming</p>
+                        <small>Python · C++</small>
+                    </div>
+
+                    <div class="skill-row">
+                        <span>02</span>
+                        <p>Web Development</p>
+                        <small>HTML · CSS</small>
+                    </div>
+
+                    <div class="skill-row">
+                        <span>03</span>
+                        <p>Data & Databases</p>
+                        <small>SQL · MySQL</small>
+                    </div>
+
+                    <div class="skill-row">
+                        <span>04</span>
+                        <p>Artificial Intelligence</p>
+                        <small>AI · Basic NLP</small>
+                    </div>
+
+                    <div class="skill-row">
+                        <span>05</span>
+                        <p>Design & Tools</p>
+                        <small>Figma · Wix · Linux</small>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- EXPERIENCE -->
+        <section class="experience-section section-padding">
+
+            <div class="section-label">
+                <span>04</span>
+                <p>BEYOND THE CLASSROOM</p>
+            </div>
+
+            <div class="experience-content">
+
+                <div>
+                    <h2>
+                        Experience that<br>
+                        shapes <em>me.</em>
+                    </h2>
+
+                    <p>
+                        Alongside my studies, I've gained experience
+                        in administration, organisation and working
+                        with information accurately.
+                    </p>
+                </div>
+
+                <div class="experience-item">
+                    <span class="project-type">2024 — PRESENT</span>
+                    <h3>Junior Administrator</h3>
+                    <p class="company-name">COA</p>
+
+                    <p>
+                        Supporting compliance documentation,
+                        record management, data entry, system
+                        updates and coordination.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="contact-section" id="contact">
+
+            <p class="contact-eyebrow">
+                HAVE A PROJECT OR OPPORTUNITY?
+            </p>
+
+            <h2>
+                Let's create<br>
+                something <em>meaningful.</em>
+            </h2>
+
+            <a href="mailto:shaimafaizal26@gmail.com" class="contact-button">
+                Get in touch ↗
+            </a>
+
+            <div class="contact-links">
+
+                <a href="mailto:shaimafaizal26@gmail.com">
+                    Email Me ↗
+                </a>
+
+                <a
+                    href="https://www.linkedin.com/in/shaima-faizal-149041395/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    LinkedIn ↗
+                </a>
+
+                <a
+                    href="https://github.com/shaimafaizal"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    GitHub ↗
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <a href="#home" class="logo">SF<span>.</span></a>
+
+        <p>Designed with curiosity and a little creativity.</p>
+
+        <span>© 2026 SHAIMA FAIZAL</span>
+
+    </footer>
+
 </body>
 </html>
